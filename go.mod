@@ -1,6 +1,6 @@
 module github.com/jonasz-lasut/function-aicr
 
-go 1.27.4
+go 1.27.5
 
 require (
 	aicr.run v1.3.0
