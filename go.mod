@@ -3,7 +3,7 @@ module github.com/jonasz-lasut/function-aicr
 go 1.27.5
 
 require (
-	aicr.run v1.3.0
+	aicr.run v1.5.0
 	github.com/alecthomas/kong v1.17.0
 	github.com/crossplane/crossplane-runtime/v2 v2.5.0
 	github.com/crossplane/crossplane/apis/v2 v2.5.0
