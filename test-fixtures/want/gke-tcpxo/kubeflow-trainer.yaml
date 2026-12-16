@@ -8,7 +8,7 @@ spec:
     chart:
       name: kubeflow-trainer
       repository: oci://ghcr.io/kubeflow/charts
-      version: 2.2.0
+      version: 2.4.0
     namespace: kubeflow
     values:
       fullnameOverride: kubeflow-trainer
