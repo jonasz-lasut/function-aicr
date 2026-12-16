@@ -8,7 +8,7 @@ spec:
     chart:
       name: k8s-aibom
       repository: oci://ghcr.io/googlecloudplatform/charts
-      version: 1.6.2
+      version: 1.7.0
     namespace: k8s-aibom-system
     values:
       config:
@@ -21,7 +21,7 @@ spec:
           level: info
         sinks: []
       image:
-        digest: sha256:5353a40010c093d31e7c8b7dc099ed54d19bc79b76f4ba71963fb44c5db7a2f3
+        digest: sha256:87fa554f15727452be86b00819ddbe61205741a8a658bb52094afb60d5e38995
         repository: ghcr.io/googlecloudplatform/k8s-aibom
         tag: ""
       install: true

@@ -5,16 +5,16 @@ AICR's bundler runs them before it writes a bundle. They guard combinations
 that install cleanly and then break a cluster. The function runs the same
 checks, with AICR's own code, on every request.
 
-Two of them matter for the stock recipes of AICR v1.3.0:
+Two of them matter for the stock recipes of AICR v1.5.0:
 
 - On AKS, a toleration without a key deadlocks the first installation of
   NodeWright's packages. The tuning manifest renders one when
   `nodeScheduling.accelerated.tolerations` is empty. The four AKS recipes
   need tolerations that name a key.
-- On OKE, the `gb300` tuning resource reboots every node it matches, so that
-  recipe needs `nodeScheduling.accelerated.nodeSelector`.
+- On OKE and Mistral, the `gb300` tuning resource reboots every node it
+  matches, so those two recipes need `nodeScheduling.accelerated.nodeSelector`.
 
-The 81 stock recipes of that version all pass the checks once both
+The 89 stock recipes of that version all pass the checks once both
 placements are stated, with keyed tolerations.
 
 AICR limits a check like these to a service or an accelerator. Such a check

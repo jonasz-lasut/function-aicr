@@ -29,9 +29,9 @@ spec:
             configMap:
               accelerator: h100
               service: eks
-            containerSHA: sha256:090b17713059b9d2a96a6eecb7540c98ec7f4603eaa9f9f3d5514b87b7c13e0d
+            containerSHA: sha256:9fa79659a5301614201d92061a76914cb0b1cb64106fa7edc5665f5aa63097fe
             dependsOn:
-              nvidia-setup-kernel: 0.10.0
+              nvidia-setup-kernel: 0.11.0
               nvidia-tuned: 0.11.1
             env:
             - name: NVIDIA_SETUP_INSTALL_KERNEL
@@ -44,12 +44,12 @@ spec:
               cpuRequest: 4
               memoryLimit: 16Gi
               memoryRequest: 8Gi
-            version: 0.10.0
+            version: 0.11.0
           nvidia-setup-kernel:
             configMap:
               accelerator: h100
               service: eks
-            containerSHA: sha256:090b17713059b9d2a96a6eecb7540c98ec7f4603eaa9f9f3d5514b87b7c13e0d
+            containerSHA: sha256:9fa79659a5301614201d92061a76914cb0b1cb64106fa7edc5665f5aa63097fe
             env:
             - name: NVIDIA_SETUP_INSTALL_KERNEL
               value: "true"
@@ -63,7 +63,7 @@ spec:
               cpuRequest: 4
               memoryLimit: 16Gi
               memoryRequest: 8Gi
-            version: 0.10.0
+            version: 0.11.0
           nvidia-tuned:
             configMap:
               accelerator: h100
@@ -71,7 +71,7 @@ spec:
               service: eks
             containerSHA: sha256:d70ce00c80181d8fdeab29941a8370aced758aa6a9db9afdc5c095b6a142032a
             dependsOn:
-              nvidia-setup-kernel: 0.10.0
+              nvidia-setup-kernel: 0.11.0
             env:
             - name: INTERRUPT
               value: "true"

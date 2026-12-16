@@ -16,7 +16,7 @@ status:
     deployedComponents:
     - name: cert-manager
       namespace: cert-manager
-      version: v1.20.2
+      version: v1.20.5
     pendingComponents:
     - name: gpu-operator
       waitingFor: cert-manager

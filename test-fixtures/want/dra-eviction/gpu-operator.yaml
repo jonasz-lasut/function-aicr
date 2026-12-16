@@ -8,7 +8,7 @@ spec:
     chart:
       name: gpu-operator
       repository: https://helm.ngc.nvidia.com/nvidia
-      version: v26.7.2
+      version: v26.7.3
     namespace: gpu-operator
     values:
       ccManager:
@@ -17,6 +17,7 @@ spec:
         tolerations: []
       dcgm:
         enabled: false
+        version: 4.6.1-1-ubuntu24.04
       dcgmExporter:
         config:
           create: false
@@ -26,6 +27,7 @@ spec:
           enabled: true
           honorLabels: true
           interval: 30s
+        version: 4.6.1-4.8.4-distroless
       devicePlugin:
         enabled: true
         env: []

@@ -89,9 +89,9 @@ isn't deployed yet:
 component "slinky-slurm" requires nodeScheduling.system.nodeSelector: its values have no node selector at …
 ```
 
-In AICR v1.3.0 the entries of `slinky-slurm`, `slurm-accounting-mariadb` and
-`nvsentinel-mongodb` require one. Of the embedded recipes, that's the six
-Slurm recipes for AKS, EKS and GKE.
+In AICR v1.5.0 the entries of `slinky-slurm`, `slurm-accounting-mariadb` and
+`nvsentinel-mongodb` require one. Of the embedded recipes, that's the seven
+Slurm recipes for AKS, EKS, GKE and kind.
 
 A component that's already deployed isn't refused. The function raises a
 Warning for it and deploys it as before, because a selector added to a
