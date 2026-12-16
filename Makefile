@@ -40,9 +40,9 @@ KIND_CLUSTER_NAME ?= function-aicr-e2e-$(E2E_PROFILE)
 # renovate: datasource=github-releases depName=crossplane/crossplane extractVersion=^v(?<version>.*)$
 CROSSPLANE_VERSION ?= 2.5.0
 # renovate: datasource=github-releases depName=crossplane-contrib/provider-helm
-PROVIDER_HELM_VERSION ?= v1.5.0
+PROVIDER_HELM_VERSION ?= v1.6.0
 # renovate: datasource=github-releases depName=crossplane-contrib/provider-kubernetes
-PROVIDER_KUBERNETES_VERSION ?= v1.4.1
+PROVIDER_KUBERNETES_VERSION ?= v1.5.0
 # renovate: datasource=github-releases depName=crossplane-contrib/function-auto-ready
 FUNCTION_AUTO_READY_VERSION ?= v0.7.5
 # renovate: datasource=docker depName=registry
