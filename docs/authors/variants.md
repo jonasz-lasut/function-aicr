@@ -32,8 +32,8 @@ AICR's own message. The names differ for every cluster, so set this field on
 the composite resource.
 
 `runtimeInventory.mode` is `enabled` or `disabled`. `enabled` adds
-`k8s-aibom`, AICR's runtime AI workload inventory, to a GKE recipe that
-doesn't include it. `disabled` removes it from one that does.
+`k8s-aibom`, AICR's inventory of the AI workloads running at runtime, to a GKE
+recipe that doesn't include it. `disabled` removes it from one that does.
 
 The XRD has to declare `profile` and `configuration` under the overlay path
 for a composite resource to set them, as the example XRD does.
