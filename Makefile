@@ -49,7 +49,7 @@ FUNCTION_AUTO_READY_VERSION ?= v0.7.5
 REGISTRY_VERSION ?= 3.1.4
 # The release without its tag's `v`, as the archive is named.
 # renovate: datasource=github-releases depName=oras-project/oras extractVersion=^v(?<version>.*)$
-ORAS_VERSION ?= 1.4.0
+ORAS_VERSION ?= 1.5.0
 # renovate: datasource=github-releases depName=kubernetes-sigs/kwok
 KWOK_VERSION ?= v0.8.0
 # renovate: datasource=go depName=gotest.tools/gotestsum
