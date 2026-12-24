@@ -44,7 +44,7 @@ PROVIDER_HELM_VERSION ?= v1.6.0
 # renovate: datasource=github-releases depName=crossplane-contrib/provider-kubernetes
 PROVIDER_KUBERNETES_VERSION ?= v1.5.0
 # renovate: datasource=github-releases depName=crossplane-contrib/function-auto-ready
-FUNCTION_AUTO_READY_VERSION ?= v0.7.5
+FUNCTION_AUTO_READY_VERSION ?= v0.7.6
 # renovate: datasource=docker depName=registry
 REGISTRY_VERSION ?= 3.1.5
 # The release without its tag's `v`, as the archive is named.
